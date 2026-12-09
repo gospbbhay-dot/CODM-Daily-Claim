@@ -1,26 +1,26 @@
 {
-  "player_id": "username",
+  "player_id": "6862456466545573889",
   "region": "auto",
   "country_guess": "IN",
   "profile": {
-    "username": "username",
-    "shortId": "8VUGGJ",
+    "username": "Aliftali",
+    "shortId": "D5GJFU",
     "picUrl": "",
     "levelImage": "https://cdn1.codashop.com/S/content/webstore/codm/images/icon_playerlevel.png",
-    "rank": "Rookie I",
-    "rankImage": "https://cdn1.codashop.com/S/content/webstore/codm/images/icon_pvp_ranking_1_rating_1.png"
+    "rank": "Elite I",
+    "rankImage": "https://cdn1.codashop.com/S/content/webstore/codm/images/icon_pvp_ranking_3_rating_1.png"
   },
   "resolved": {
     "region": "sa",
-    "country": "AU"
+    "country": "EC"
   },
-  "country": "AU",
+  "country": "EC",
   "freebies": [
     {
       "skuId": "com.activision.callofduty.webstore_53_0_0",
       "name": "DAILY GIFT",
       "status": "ACTIVE",
-      "buyUrl": "https://order-eu.codashop.com/claim-freebie-reward",
+      "buyUrl": "https://order-sg.codashop.com/claim-freebie-reward",
       "remaining": 1,
       "limit": 1,
       "refreshRate": 86400.0,
