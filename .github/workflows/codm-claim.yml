@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 env:
-  USERNAME: "6862456466545573889"   # your codm id/username
+  USERNAME: "7669387427888168962"   # your codm id/username
   REGION: "auto"             # auto mostly works. if it doesn't then manually try entering your region
 
 jobs:
